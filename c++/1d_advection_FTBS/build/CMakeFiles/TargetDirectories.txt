@@ -1,0 +1,3 @@
+/home/dio/Documents/modelling/numerical_analysis/Numerical-Analysis/c++/1d_advection_FTBS/build/CMakeFiles/1d_advection_ftbs.dir
+/home/dio/Documents/modelling/numerical_analysis/Numerical-Analysis/c++/1d_advection_FTBS/build/CMakeFiles/edit_cache.dir
+/home/dio/Documents/modelling/numerical_analysis/Numerical-Analysis/c++/1d_advection_FTBS/build/CMakeFiles/rebuild_cache.dir

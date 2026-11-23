@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/1d_advection_ftbs.dir/link.d CMakeFiles/1d_advection_ftbs.dir/main.cpp.o -o 1d_advection_ftbs

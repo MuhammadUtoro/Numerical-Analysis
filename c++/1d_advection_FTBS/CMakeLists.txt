@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 4.2)
+project(1d_advection_ftbs)
+add_executable(${PROJECT_NAME} main.cpp)
+set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD_REQUIRED YES)
+set(CMAKE_CXX_EXTENSIONS OFF)
